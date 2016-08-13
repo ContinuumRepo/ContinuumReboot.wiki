@@ -23,3 +23,8 @@ Continuum is a face paced action arcade shooter where the player controls the fl
 **Disable stacking:** any stacked objects would fall through the bottom of the screen and eventually automatically destroyed. 
 
 **Clear (X) amount of rows:** Objects still stack but the bottom (X) rows have been removed (the stacked objects above would take their place).
+
+Stretch goals:
+
+* Have enemies who stop in front of the player and shoot back.
+* Intricate pattern sequences for bricks. 
