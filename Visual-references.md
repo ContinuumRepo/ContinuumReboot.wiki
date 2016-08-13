@@ -11,15 +11,15 @@
 
 **Aesthetic references:**
 
-_Games_
+_Games:_
 * Tron: Evolution (2010, Propaganda Games, SuperVillain Studios).
 * Beat Racer (2016, Lila soft).
 
-_Movies/TV shows_
+_Movies/TV shows:_
 * Tron (1982, Steven Lisberger, Donald Kushner).
 * Tron: Legacy (2010, Joseph Kosinski, Sean Bailey, Jeffrey Silver, Steven Lisberger).
 
-_Music_
+_Music:_
 * Stranger Things (2016, TV series).
 * Daft Punk.
 * 8 bit arcade music.
