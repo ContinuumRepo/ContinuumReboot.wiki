@@ -1,0 +1,1 @@
+Continuum is a face paced action arcade shooter where the player controls the flow of time. This is based on their vertical position on the screen and the distance between them and the bottom of the screen. 
