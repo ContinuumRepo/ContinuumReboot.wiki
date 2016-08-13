@@ -1,4 +1,4 @@
-Gameplay references:
+**Gameplay references:**
 
 * Space Invaders (1978, Taito Corporation).
 * Galaxian (1979, Namco, Atari, Majesco).
@@ -9,17 +9,17 @@ Gameplay references:
 * Hyper Burner (2016, Bad Potion).
 * AudioSurf (2008, Dylan Fitterer, Audiosurf, LLC.).
 
-Aesthetic references:
+**Aesthetic references:**
 
-Games
+_Games_
 * Tron: Evolution (2010, Propaganda Games, SuperVillain Studios).
 * Beat Racer (2016, Lila soft).
 
-Movies/TV shows
+_Movies/TV shows_
 * Tron (1982, Steven Lisberger, Donald Kushner).
 * Tron: Legacy (2010, Joseph Kosinski, Sean Bailey, Jeffrey Silver, Steven Lisberger).
 
-Music
+_Music_
 * Stranger Things (2016, TV series).
 * Daft Punk.
 * 8 bit arcade music.
