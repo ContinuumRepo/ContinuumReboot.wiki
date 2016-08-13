@@ -1,6 +1,6 @@
-**Week 3 - (15/08/2016):** Menu soundtrack completed.
+**Week 3 - (15/08/2016):** Menu soundtrack completed. Create group.
 
-**Week 4 - (22/08/2016):** Menu UI completed.
+**Week 4 - (22/08/2016):** Menu UI completed. Finalize group name.
 
 **Week 5 - (29/08/2016):** Start social media integration.
 
@@ -8,15 +8,15 @@
 
 **Semester Break - (12/09/2016):** Feature implementation. Scope revision.
 
-**Week 7 - (19/09/2016):** Tweak particle effects. Add powerup functionality.
+**Week 7 - (19/09/2016):** Tweak particle effects. Add power-up functionality.
 
 **Week 8 - (26/09/2016):** Main soundtrack completed.
 
-**Week 9 - (03/10/2016):** Complete website (wait for presskit).
+**Week 9 - (03/10/2016):** Complete website (wait for press kit).
 
 **Week 10 - (10/10/2016):** All features implemented. Playtest.
 
-**Week 11 - (17/10/2016):** Full art complete (logo, splash screen, app icon, etc). Add presskit to website.
+**Week 11 - (17/10/2016):** Full art complete (logo, splash screen, app icon, etc). Add press kit to website.
 
 **Week 12 - (24/10/2016):** Playtest and tweak, bug fixing.
 
