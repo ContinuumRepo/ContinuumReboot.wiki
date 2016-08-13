@@ -8,7 +8,7 @@
 
 **Semester Break - (12/09/2016):** Feature implementation. Scope revision.
 
-**Week 7 - (19/09/2016):** Tweak particle effects.
+**Week 7 - (19/09/2016):** Tweak particle effects. Add powerup functionality.
 
 **Week 8 - (26/09/2016):** Main soundtrack completed.
 
