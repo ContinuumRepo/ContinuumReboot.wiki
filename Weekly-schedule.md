@@ -2,7 +2,7 @@
 
 **Week 4 - (22/08/2016):** Menu UI completed.
 
-**Week 5 - (29/08/2016):**
+**Week 5 - (29/08/2016):** Start social media integration.
 
 **Week 6 - (05/09/2016):** Beta game ready. Main game playable and working.
 
@@ -12,11 +12,11 @@
 
 **Week 8 - (26/09/2016):** Main soundtrack completed.
 
-**Week 9 - (03/10/2016):** 
+**Week 9 - (03/10/2016):** Complete website (wait for presskit).
 
 **Week 10 - (10/10/2016):** All features implemented. Playtest.
 
-**Week 11 - (17/10/2016):** Full art complete (logo, splash screen, app icon, etc).
+**Week 11 - (17/10/2016):** Full art complete (logo, splash screen, app icon, etc). Add presskit to website.
 
 **Week 12 - (24/10/2016):** Playtest and tweak, bug fixing.
 
