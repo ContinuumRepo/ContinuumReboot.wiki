@@ -1,0 +1,23 @@
+**Week 3 - (15/08/2016):** Menu soundtrack completed.
+
+**Week 4 - (22/08/2016):** Menu UI completed.
+
+**Week 5 - (29/08/2016):**
+
+**Week 6 - (05/09/2016):** Beta game ready. Main game playable and working.
+
+**Semester Break - (12/09/2016):** Feature implementation. Scope revision.
+
+**Week 7 - (19/09/2016):**
+
+**Week 8 - (26/09/2016):** Main soundtrack completed.
+
+**Week 9 - (03/10/2016):** 
+
+**Week 10 - (10/10/2016):** All features implemented. Playtest.
+
+**Week 11 - (17/10/2016):** Full art complete (logo, splash screen, app icon, etc).
+
+**Week 12 - (24/10/2016):** Playtest and tweak, bug fixing.
+
+**Week 13 - (31/10/2016):** PAX time (Final submission).
