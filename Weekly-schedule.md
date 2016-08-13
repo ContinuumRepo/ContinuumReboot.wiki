@@ -14,10 +14,10 @@
 
 **Week 9 - (03/10/2016):** Complete website (wait for press kit).
 
-**Week 10 - (10/10/2016):** All features implemented. Playtest.
+**Week 10 - (10/10/2016):** All features implemented. Playtest. Optimize visuals and code.
 
 **Week 11 - (17/10/2016):** Full art complete (logo, splash screen, app icon, etc). Add press kit to website.
 
-**Week 12 - (24/10/2016):** Playtest and tweak, bug fixing.
+**Week 12 - (24/10/2016):** Playtest and tweak, bug fixing. Finish optimization.
 
 **Week 13 - (31/10/2016):** PAX time (Final submission).
