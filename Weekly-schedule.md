@@ -1,4 +1,4 @@
-A week by week proposed schedule, open to discussion.
+A week-by-week proposed schedule leading up to PAX Aus, open to discussion.
 
 **Week 3 - (15/08/2016):** Menu soundtrack completed. Create group.
 
