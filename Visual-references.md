@@ -4,7 +4,8 @@ Gameplay references:
 * Galaxian (1979, Namco, Atari, Majesco).
 * Galaga (1981, Namco, Atari, Bandai, Majesco).
 * Gaplus (1984, Namco). Sequel to Galaga, allows vertical movement.
-* Super Hot (2016, SUPEHOT Team).
+* Tetris (1984, Alexey Pajitnov, Vladimir Pokhilko). Stacking
+* Super Hot (2016, SUPEHOT Team). Dynamic time scale.
 * Hyper Burner (2016, Bad Potion).
 * AudioSurf (2008, Dylan Fitterer, Audiosurf, LLC.).
 
