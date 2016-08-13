@@ -1,3 +1,5 @@
+A week by week proposed schedule, open to discussion.
+
 **Week 3 - (15/08/2016):** Menu soundtrack completed. Create group.
 
 **Week 4 - (22/08/2016):** Menu UI completed. Finalize group name.
